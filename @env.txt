@@ -1,0 +1,20 @@
+# Project INDRA Environment Variables
+# 보안상의 이유로 이 파일을 수정하면 .env.local로 복사됩니다.
+# .env.local 파일은 git에 커밋되지 않으며 로컬 개발 환경에서만 사용됩니다.
+
+# -----------------------------------------------------------------------------
+# 1. Supabase Configuration (Database & Auth)
+# -----------------------------------------------------------------------------
+# User Provided Key로부터 프로젝트 Ref(aaddtgtjqabmjrcsrwcv)를 추출하여 URL 자동 생성
+NEXT_PUBLIC_SUPABASE_URL=https://aaddtgtjqabmjrcsrwcv.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFhZGR0Z3RqcWFibWpyY3Nyd2N2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjQ2MDMwNzEsImV4cCI6MjA4MDE3OTA3MX0.2mQ2TJ_efcdl8sp6IUykSQhWR5J2DJVSQjxFKTdwcRQ
+
+# -----------------------------------------------------------------------------
+# 2. Google Gemini API (AI Intelligence)
+# -----------------------------------------------------------------------------
+GEMINI_API_KEY=AIzaSyC5JBYgoxR8Yr4N6yaDtdyr8xj8wJByxrg
+
+# -----------------------------------------------------------------------------
+# 3. Service Configuration
+# -----------------------------------------------------------------------------
+NEXT_PUBLIC_API_URL=http://localhost:3000/api

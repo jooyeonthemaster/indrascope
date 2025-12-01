@@ -6,21 +6,41 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "pipeline": "tsx scripts/pipeline.ts",
+    "pipeline:crawl": "tsx scripts/pipeline.ts crawl",
+    "pipeline:analyze": "tsx scripts/pipeline.ts analyze",
+    "pipeline:stage": "tsx scripts/pipeline.ts stage",
+    "pipeline:review": "tsx scripts/pipeline.ts review",
+    "pipeline:upload": "tsx scripts/pipeline.ts upload",
+    "pipeline:status": "tsx scripts/pipeline.ts status"
   },
   "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@supabase/supabase-js": "^2.86.0",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.23.25",
+    "lucide-react": "^0.555.0",
+    "next": "14.2.33",
     "react": "^18",
     "react-dom": "^18",
-    "next": "14.2.33"
+    "react-force-graph-2d": "^1.29.0",
+    "react-force-graph-3d": "^1.29.0",
+    "tailwind-merge": "^3.4.0",
+    "three": "^0.181.2",
+    "three-spritetext": "^1.10.0",
+    "zustand": "^5.0.9"
   },
   "devDependencies": {
-    "typescript": "^5",
     "@types/node": "^20",
     "@types/react": "^18",
     "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.33",
+    "playwright": "^1.52.0",
     "postcss": "^8",
     "tailwindcss": "^3.4.1",
-    "eslint": "^8",
-    "eslint-config-next": "14.2.33"
+    "tsx": "^4.19.0",
+    "typescript": "^5"
   }
 }
